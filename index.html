@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" onclick="toggleTheme()" />
+            <div class="slider">
+                <span class="icon sun">☀️</span>
+                <span class="icon moon">🌙</span>
+                <div class="ball"></div>
+            </div>
+        </label>
+    </div>
+
+    <div class="container">
+        <div class="calculator-box">
+            <h1>Age Calculator</h1>
+            <div class="input-box">
+                <input type="date" id="dateInput">
+                <button class="ripple-btn" onclick="calculateAge(event)">
+                    Calculate
+                </button>
+            </div>
+            <p id="result"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
